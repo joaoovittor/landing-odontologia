@@ -1,351 +1,280 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta
-      name="description"
-      content="Odontologia e estética de alto padrão em Oratórios e Ponte Nova. Agende sua consulta na SorrisoPremium."
-    >
-    <title>SorrisoPremium - Odontologia de Excelência</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    >
-    <link rel="stylesheet" href="style.css">
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
-  </head>
-  <body>
-    <header class="header">
-      <a class="header__brand" href="#inicio" aria-label="SorrisoPremium - início">
-        <img class="header__logo" src="img/icons/logo_dente.svg" alt="">
-        <span class="header__brand-copy">
-          <span class="header__brand-name">SorrisoPremium</span>
-          <span class="header__brand-tagline">Odontologia de Excelência</span>
-        </span>
-      </a>
 
-      <nav class="nav" id="navegacao-principal" aria-label="Navegação principal">
-        <ul class="nav__list">
-          <li class="nav__item"><a class="nav__link" href="#tratamentos">Tratamentos</a></li>
-          <li class="nav__item"><a class="nav__link" href="#unidades">Unidades</a></li>
-          <li class="nav__item"><a class="nav__link" href="#avaliacoes">Avaliações</a></li>
-          <li class="nav__item"><a class="nav__link" href="#sobre">Sobre Nós</a></li>
-        </ul>
-      </nav>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Odontologia e estética de alto padrão em Ponte Nova e Guarapiranga. Agende sua consulta na SorrisoPremium.">
+  <title>SorrisoPremium - Odontologia de Excelência</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
 
-      <a class="button button--primary header__cta" href="#contato" data-whatsapp="geral">
-        <i class="ph ph-whatsapp-logo" aria-hidden="true"></i>
-        <span>Agendar Consulta</span>
-      </a>
-
-      <button
-        class="header__menu-toggle"
-        type="button"
-        aria-label="Abrir menu"
-        aria-controls="navegacao-principal"
-        aria-expanded="false"
-      >
-        <i class="ph ph-list" aria-hidden="true"></i>
-      </button>
-    </header>
-
-    <main>
-      <section class="hero" id="inicio" aria-labelledby="hero-title">
-        <div class="hero__content">
-          <p class="hero__badge">Saúde • Estética • Bem-estar</p>
-          <h1 class="hero__title" id="hero-title">
-            Seu melhor sorriso, com todo o cuidado que você merece.
-          </h1>
-          <p class="hero__description">
-            Odontologia e estética de alto padrão em Oratórios e Ponte Nova.
-          </p>
-          <a class="button button--primary hero__cta" href="#contato" data-whatsapp="hero">
-            <i class="ph ph-whatsapp-logo" aria-hidden="true"></i>
-            <span>Agendar Consulta pelo WhatsApp <span aria-hidden="true">→</span></span>
-          </a>
-        </div>
-        <div class="hero__media">
-          <img
-            class="hero__image"
-            src="img/Sorriso radiante na clínica odontológica.png"
-            alt="Paciente sorrindo em uma clínica odontológica moderna"
-          >
-        </div>
-      </section>
-
-      <section class="tratamentos" id="tratamentos" aria-labelledby="tratamentos-title">
-        <div class="tratamentos__container">
-          <h2 class="tratamentos__title" id="tratamentos-title">Nossos Tratamentos</h2>
-          <div class="tratamentos__grid">
-            <article class="tratamentos__card">
-              <a class="tratamentos__link" href="#contato" data-whatsapp="geral">
-                <img
-                  class="tratamentos__icon"
-                  src="img/icons/tratamento_odontologia_estetica.svg"
-                  alt=""
-                >
-                <h3 class="tratamentos__card-title">Odontologia Estética</h3>
-              </a>
-            </article>
-            <article class="tratamentos__card">
-              <a class="tratamentos__link" href="#contato" data-whatsapp="geral">
-                <img class="tratamentos__icon" src="img/icons/implante_dentario.svg" alt="">
-                <h3 class="tratamentos__card-title">Implantes Dentários</h3>
-              </a>
-            </article>
-            <article class="tratamentos__card">
-              <a class="tratamentos__link" href="#contato" data-whatsapp="geral">
-                <img class="tratamentos__icon" src="img/icons/ortodontia.svg" alt="">
-                <h3 class="tratamentos__card-title">Ortodontia</h3>
-              </a>
-            </article>
-            <article class="tratamentos__card">
-              <a class="tratamentos__link" href="#contato" data-whatsapp="geral">
-                <img class="tratamentos__icon" src="img/icons/harmonizacao_facial.svg" alt="">
-                <h3 class="tratamentos__card-title">Harmonização Facial</h3>
-              </a>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="clinica" id="unidades" aria-labelledby="clinica-title">
-        <div class="clinica__container">
-          <header class="clinica__header">
-            <h2 class="clinica__title" id="clinica-title">Nossa Clínica</h2>
-            <p class="clinica__subtitle">
-              Sempre perto de você, com estrutura moderna e equipe especializada.
-            </p>
-          </header>
-          <div class="clinica__content">
-            <img
-              class="clinica__image"
-              src="img/fa02.webp"
-              alt="Fachada moderna da clínica SorrisoPremium"
-              loading="lazy"
-            >
-            <div class="clinica__details">
-              <div class="clinica__detail">
-                <i class="ph ph-map-pin" aria-hidden="true"></i>
-                <p class="clinica__detail-copy">
-                  <span>Rua José Mendes, 123</span>
-                  <span>Oratórios – MG</span>
-                </p>
-              </div>
-              <div class="clinica__detail">
-                <i class="ph ph-clock" aria-hidden="true"></i>
-                <p class="clinica__detail-copy">
-                  <span>Segunda a Sexta: 08h às 20h</span>
-                  <span>Sábado: 08h às 12h</span>
-                </p>
-              </div>
-              <a
-                class="button button--secondary clinica__map-link"
-                href="https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Mendes%2C+123%2C+Orat%C3%B3rios%2C+MG"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <i class="ph ph-map-pin" aria-hidden="true"></i>
-                <span>Ver no Google Maps <span aria-hidden="true">→</span></span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="sobre" id="sobre" aria-labelledby="sobre-title">
-        <div class="sobre__container">
-          <div class="sobre__content">
-            <p class="sobre__eyebrow">Sobre Nós</p>
-            <h2 class="sobre__title" id="sobre-title">
-              Cuidando de sorrisos, construindo confiança.
-            </h2>
-            <p class="sobre__description">
-              A SorrisoPremium nasceu com o propósito de transformar sorrisos e elevar a autoestima
-              das pessoas, unindo tecnologia, atendimento humanizado e um cuidado completo.
-            </p>
-            <a class="button button--primary sobre__cta" href="#contato" data-whatsapp="sobre">
-              <span>Conheça mais sobre nós <span aria-hidden="true">→</span></span>
-            </a>
-          </div>
-          <div class="sobre__media">
-            <img
-              class="sobre__image"
-              src="img/sorrisopremium-sobre-nos-800x450.webp"
-              alt="Recepção acolhedora da clínica SorrisoPremium"
-              loading="lazy"
-            >
-          </div>
-        </div>
-      </section>
-
-      <section class="avaliacoes" id="avaliacoes" aria-labelledby="avaliacoes-title">
-        <div class="avaliacoes__container">
-          <header class="avaliacoes__header">
-            <h2 class="avaliacoes__title" id="avaliacoes-title">Avaliações de Pacientes</h2>
-            <p class="avaliacoes__subtitle">A confiança de quem já sorriu com a gente.</p>
-          </header>
-          <div class="avaliacoes__grid">
-            <article class="avaliacoes__card">
-              <div class="avaliacoes__stars" aria-label="5 de 5 estrelas">
-                <i class="ph-fill ph-star" aria-hidden="true"></i>
-                <i class="ph-fill ph-star" aria-hidden="true"></i>
-                <i class="ph-fill ph-star" aria-hidden="true"></i>
-                <i class="ph-fill ph-star" aria-hidden="true"></i>
-                <i class="ph-fill ph-star" aria-hidden="true"></i>
-              </div>
-              <blockquote class="avaliacoes__quote">
-                <p>“Atendimento impecável e resultado incrível! Recomendo demais!”</p>
-              </blockquote>
-              <div class="avaliacoes__author">
-                <img
-                  class="avaliacoes__avatar"
-                  src="img/avatar/juliana_alves.png"
-                  alt=""
-                  loading="lazy"
-                >
-                <p class="avaliacoes__author-name">Juliana Mendes – Oratórios</p>
-              </div>
-            </article>
-            <article class="avaliacoes__card">
-              <div class="avaliacoes__stars" aria-label="5 de 5 estrelas">
-                <i class="ph-fill ph-star" aria-hidden="true"></i>
-                <i class="ph-fill ph-star" aria-hidden="true"></i>
-                <i class="ph-fill ph-star" aria-hidden="true"></i>
-                <i class="ph-fill ph-star" aria-hidden="true"></i>
-                <i class="ph-fill ph-star" aria-hidden="true"></i>
-              </div>
-              <blockquote class="avaliacoes__quote">
-                <p>“Profissionais atenciosos e uma clínica com estrutura incrível!”</p>
-              </blockquote>
-              <div class="avaliacoes__author">
-                <img
-                  class="avaliacoes__avatar"
-                  src="img/avatar/rafael_souza.png"
-                  alt=""
-                  loading="lazy"
-                >
-                <p class="avaliacoes__author-name">Rafael Souza – Ponte Nova</p>
-              </div>
-            </article>
-            <article class="avaliacoes__card">
-              <div class="avaliacoes__stars" aria-label="5 de 5 estrelas">
-                <i class="ph-fill ph-star" aria-hidden="true"></i>
-                <i class="ph-fill ph-star" aria-hidden="true"></i>
-                <i class="ph-fill ph-star" aria-hidden="true"></i>
-                <i class="ph-fill ph-star" aria-hidden="true"></i>
-                <i class="ph-fill ph-star" aria-hidden="true"></i>
-              </div>
-              <blockquote class="avaliacoes__quote">
-                <p>“Me senti muito bem cuidada em todas as etapas. Excelente atendimento!”</p>
-              </blockquote>
-              <div class="avaliacoes__author">
-                <img
-                  class="avaliacoes__avatar"
-                  src="img/avatar/carla_mendes.png"
-                  alt=""
-                  loading="lazy"
-                >
-                <p class="avaliacoes__author-name">Ana Paula Ribeiro – Oratórios</p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer" id="contato">
-      <div class="footer__container">
-        <div class="footer__content">
-          <section class="footer__brand" aria-label="SorrisoPremium">
-            <a class="footer__brand-link" href="#inicio">
-              <img class="footer__logo" src="img/icons/logo_dente.svg" alt="">
-              <span>SorrisoPremium - Odontologia de Excelência</span>
-            </a>
-            <p class="footer__tagline">Cuidando do seu sorriso, transformando a sua vida.</p>
-            <ul class="footer__social-list" aria-label="Redes sociais">
-              <li>
-                <a
-                  class="footer__social-link"
-                  href="https://www.instagram.com/"
-                  aria-label="Instagram"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img src="img/icons/instagram.svg" alt="">
-                </a>
-              </li>
-              <li>
-                <a
-                  class="footer__social-link"
-                  href="#contato"
-                  aria-label="WhatsApp"
-                  data-whatsapp="geral"
-                >
-                  <img src="img/icons/whatsapp.svg" alt="">
-                </a>
-              </li>
-              <li>
-                <a
-                  class="footer__social-link"
-                  href="https://www.youtube.com/"
-                  aria-label="YouTube"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <img src="img/icons/youtube.svg" alt="">
-                </a>
-              </li>
-            </ul>
-          </section>
-
-          <div class="footer__map">
-            <img
-              class="footer__map-image"
-              src="img/mapa.webp"
-              alt="Mapa ilustrativo da região de Oratórios"
-              loading="lazy"
-            >
-          </div>
-
-          <section class="footer__clinic" aria-labelledby="footer-clinic-title">
-            <h2 class="footer__heading" id="footer-clinic-title">Nossa Clínica</h2>
-            <p class="footer__address">
-              <i class="ph ph-map-pin" aria-hidden="true"></i>
-              <span>Oratórios – MG</span>
-            </p>
-            <p class="footer__address">
-              <i class="ph ph-map-pin" aria-hidden="true"></i>
-              <span>Rua José Mendes, 123</span>
-            </p>
-          </section>
-        </div>
-
-        <div class="footer__bottom">
-          <p class="footer__copyright">
-            © 2025 SorrisoPremium. Todos os direitos reservados.
-          </p>
-          <ul class="footer__legal-list">
-            <li><a class="footer__legal-link" href="#contato">Política de Privacidade</a></li>
-            <li aria-hidden="true">|</li>
-            <li><a class="footer__legal-link" href="#contato">Termos de Uso</a></li>
-          </ul>
-        </div>
-      </div>
-    </footer>
-
-    <a
-      class="whatsapp-float"
-      href="#contato"
-      data-whatsapp="geral"
-      aria-label="Falar no WhatsApp"
-    >
-      <i class="ph ph-whatsapp-logo" aria-hidden="true"></i>
+<body>
+  <header class="header">
+    <a class="header__brand" href="#inicio" aria-label="SorrisoPremium - início">
+      <img class="header__logo" src="img/icons/logo_dente.svg" alt="">
+      <span class="header__brand-copy">
+        <span class="header__brand-name">SorrisoPremium</span>
+        <span class="header__brand-tagline">Odontologia de Excelência</span>
+      </span>
     </a>
 
-    <script src="script.js" defer></script>
-  </body>
+    <nav class="nav" id="navegacao-principal" aria-label="Navegação principal">
+      <ul class="nav__list">
+        <li class="nav__item"><a class="nav__link" href="#tratamentos">Tratamentos</a></li>
+        <li class="nav__item"><a class="nav__link" href="#unidades">Unidades</a></li>
+        <li class="nav__item"><a class="nav__link" href="#avaliacoes">Avaliações</a></li>
+        <li class="nav__item"><a class="nav__link" href="#sobre">Sobre Nós</a></li>
+      </ul>
+    </nav>
+
+    <a class="button button--primary header__cta" href="https://wa.me/5531984519234?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20SorrisoPremium%20e%20gostaria%20de%20agendar%20uma%20consulta." data-whatsapp="geral" target="_blank" rel="noopener noreferrer">
+      <i class="ph ph-whatsapp-logo" aria-hidden="true"></i>
+      <span>Agendar Consulta</span>
+    </a>
+
+    <button class="header__menu-toggle" type="button" aria-label="Abrir menu" aria-controls="navegacao-principal" aria-expanded="false">
+      <i class="ph ph-list" aria-hidden="true"></i>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__content">
+        <p class="hero__badge">Saúde • Estética • Bem-estar</p>
+        <h1 class="hero__title" id="hero-title">
+          Seu melhor sorriso, com todo o cuidado que você merece.
+        </h1>
+        <p class="hero__description">
+          Odontologia e estética de alto padrão em Ponte Nova e Guarapiranga.
+        </p>
+        <a class="button button--primary hero__cta" href="https://wa.me/5531984519234?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20SorrisoPremium%20e%20gostaria%20de%20agendar%20uma%20consulta." data-whatsapp="hero" target="_blank" rel="noopener noreferrer">
+          <i class="ph ph-whatsapp-logo" aria-hidden="true"></i>
+          <span>Agendar Consulta pelo WhatsApp <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+      <div class="hero__media">
+        <img class="hero__image" src="./img/sorriso-premium.png" alt="Paciente sorrindo em uma clínica odontológica moderna">
+      </div>
+    </section>
+
+    <section class="tratamentos" id="tratamentos" aria-labelledby="tratamentos-title">
+      <div class="tratamentos__container">
+        <h2 class="tratamentos__title" id="tratamentos-title">Nossos Tratamentos</h2>
+        <div class="tratamentos__grid">
+          <article class="tratamentos__card">
+            <img class="tratamentos__icon" src="img/icons/tratamento_odontologia_estetica.svg" alt="">
+            <h3 class="tratamentos__card-title">Odontologia Estética</h3>
+            <p class="tratamentos__card-desc">Lentes de contato dental e clareamento para um sorriso natural.</p>
+          </article>
+          <article class="tratamentos__card">
+            <img class="tratamentos__icon" src="img/icons/implante_dentario.svg" alt="">
+            <h3 class="tratamentos__card-title">Implantes Dentários</h3>
+            <p class="tratamentos__card-desc">Recupere sua mastigação e segurança com implantes modernos.</p>
+          </article>
+          <article class="tratamentos__card">
+            <img class="tratamentos__icon" src="img/icons/ortodontia.svg" alt="">
+            <h3 class="tratamentos__card-title">Ortodontia</h3>
+            <p class="tratamentos__card-desc">Alinhadores invisíveis e aparelhos para um sorriso alinhado.</p>
+          </article>
+          <article class="tratamentos__card">
+            <img class="tratamentos__icon" src="img/icons/harmonizacao_facial.svg" alt="">
+            <h3 class="tratamentos__card-title">Harmonização Facial</h3>
+            <p class="tratamentos__card-desc">Procedimentos sutis para realçar seus traços com naturalidade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="clinica" id="unidades" aria-labelledby="clinica-title">
+      <div class="clinica__container">
+        <header class="clinica__header">
+          <h2 class="clinica__title" id="clinica-title">Nossa Clínica</h2>
+          <p class="clinica__subtitle">
+            Sempre perto de você, com estrutura moderna e equipe especializada.
+          </p>
+        </header>
+        <div class="clinica__content">
+          <img class="clinica__image" src="img/fa02.webp" alt="Fachada moderna da clínica SorrisoPremium" loading="lazy">
+          <div class="clinica__details">
+            <h3 class="clinica__unit-title">
+              <i class="ph ph-map-pin" aria-hidden="true"></i>
+              <span>Ponte Nova – MG</span>
+            </h3>
+            <div class="clinica__detail">
+              <i class="ph ph-map-pin" aria-hidden="true"></i>
+              <p class="clinica__detail-copy">
+                <span>Rua José Mendes, 123 – Guarapiranga</span>
+                <span>Ponte Nova – MG</span>
+              </p>
+            </div>
+            <div class="clinica__detail">
+              <i class="ph ph-clock" aria-hidden="true"></i>
+              <p class="clinica__detail-copy">
+                <span>Segunda a Sexta: 08h às 20h</span>
+                <span>Sábado: 08h às 12h</span>
+              </p>
+            </div>
+            <a class="button button--secondary clinica__map-link" href="https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Mendes%2C+123%2C+Guarapiranga%2C+Ponte+Nova%2C+MG" target="_blank" rel="noopener noreferrer">
+              <i class="ph ph-map-pin" aria-hidden="true"></i>
+              <span>Ver no Google Maps <span aria-hidden="true">→</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sobre" id="sobre" aria-labelledby="sobre-title">
+      <div class="sobre__container">
+        <div class="sobre__content">
+          <p class="sobre__eyebrow">Sobre Nós</p>
+          <h2 class="sobre__title" id="sobre-title">
+            Cuidando de sorrisos, construindo confiança.
+          </h2>
+          <p class="sobre__description">
+            A SorrisoPremium nasceu com o propósito de transformar sorrisos e elevar a autoestima
+            das pessoas, unindo tecnologia, atendimento humanizado e um cuidado completo.
+          </p>
+          <a class="button button--primary sobre__cta" href="https://wa.me/5531984519234?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20SorrisoPremium%20e%20gostaria%20de%20agendar%20uma%20consulta." data-whatsapp="sobre" target="_blank" rel="noopener noreferrer">
+            <span>Conheça mais sobre nós <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+        <div class="sobre__media">
+          <img class="sobre__image" src="img/sorrisopremium-sobre-nos-800x450.webp" alt="Recepção acolhedora da clínica SorrisoPremium" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="avaliacoes" id="avaliacoes" aria-labelledby="avaliacoes-title">
+      <div class="avaliacoes__container">
+        <header class="avaliacoes__header">
+          <h2 class="avaliacoes__title" id="avaliacoes-title">Avaliações de Pacientes</h2>
+          <p class="avaliacoes__subtitle">A confiança de quem já sorriu com a gente.</p>
+        </header>
+        <div class="avaliacoes__grid">
+          <article class="avaliacoes__card">
+            <div class="avaliacoes__stars" aria-label="5 de 5 estrelas">
+              <i class="ph-fill ph-star" aria-hidden="true"></i>
+              <i class="ph-fill ph-star" aria-hidden="true"></i>
+              <i class="ph-fill ph-star" aria-hidden="true"></i>
+              <i class="ph-fill ph-star" aria-hidden="true"></i>
+              <i class="ph-fill ph-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="avaliacoes__quote">
+              <p>“Atendimento impecável e resultado incrível! Recomendo demais!”</p>
+            </blockquote>
+            <div class="avaliacoes__author">
+              <img class="avaliacoes__avatar" src="img/avatar/juliana_alves.png" alt="" loading="lazy">
+              <p class="avaliacoes__author-name">Juliana Mendes – Guarapiranga</p>
+            </div>
+          </article>
+          <article class="avaliacoes__card">
+            <div class="avaliacoes__stars" aria-label="5 de 5 estrelas">
+              <i class="ph-fill ph-star" aria-hidden="true"></i>
+              <i class="ph-fill ph-star" aria-hidden="true"></i>
+              <i class="ph-fill ph-star" aria-hidden="true"></i>
+              <i class="ph-fill ph-star" aria-hidden="true"></i>
+              <i class="ph-fill ph-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="avaliacoes__quote">
+              <p>“Profissionais atenciosos e uma clínica com estrutura incrível!”</p>
+            </blockquote>
+            <div class="avaliacoes__author">
+              <img class="avaliacoes__avatar" src="img/avatar/rafael_souza.png" alt="" loading="lazy">
+              <p class="avaliacoes__author-name">Rafael Souza – Ponte Nova</p>
+            </div>
+          </article>
+          <article class="avaliacoes__card">
+            <div class="avaliacoes__stars" aria-label="5 de 5 estrelas">
+              <i class="ph-fill ph-star" aria-hidden="true"></i>
+              <i class="ph-fill ph-star" aria-hidden="true"></i>
+              <i class="ph-fill ph-star" aria-hidden="true"></i>
+              <i class="ph-fill ph-star" aria-hidden="true"></i>
+              <i class="ph-fill ph-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="avaliacoes__quote">
+              <p>“Me senti muito bem cuidada em todas as etapas. Excelente atendimento!”</p>
+            </blockquote>
+            <div class="avaliacoes__author">
+              <img class="avaliacoes__avatar" src="img/avatar/carla_mendes.png" alt="" loading="lazy">
+              <p class="avaliacoes__author-name">Ana Paula Ribeiro – Guarapiranga</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contato">
+    <div class="footer__container">
+      <div class="footer__content">
+        <section class="footer__brand" aria-label="SorrisoPremium">
+          <a class="footer__brand-link" href="#inicio">
+            <img class="footer__logo" src="img/icons/logo_dente.svg" alt="">
+            <span>SorrisoPremium - Odontologia de Excelência</span>
+          </a>
+          <p class="footer__tagline">Cuidando do seu sorriso, transformando a sua vida.</p>
+          <ul class="footer__social-list" aria-label="Redes sociais">
+            <li>
+              <a class="footer__social-link" href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                <img src="img/icons/instagram.svg" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer__social-link" href="https://wa.me/5531984519234?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20SorrisoPremium%20e%20gostaria%20de%20agendar%20uma%20consulta." aria-label="WhatsApp" data-whatsapp="geral" target="_blank" rel="noopener noreferrer">
+                <img src="img/icons/whatsapp.svg" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer__social-link" href="https://www.youtube.com/" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                <img src="img/icons/youtube.svg" alt="">
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <div class="footer__map">
+          <a class="footer__map-link" href="https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Mendes%2C+123%2C+Guarapiranga%2C+Ponte+Nova%2C+MG" target="_blank" rel="noopener noreferrer" aria-label="Abrir localização no Google Maps">
+            <img class="footer__map-image" src="img/mapa.webp" alt="Mapa ilustrativo da região de Ponte Nova" loading="lazy">
+            <span class="footer__map-badge"><i class="ph ph-map-pin" aria-hidden="true"></i> Ver no Google Maps</span>
+          </a>
+        </div>
+
+        <section class="footer__clinic" aria-labelledby="footer-clinic-title">
+          <h2 class="footer__heading" id="footer-clinic-title">Nossa Clínica</h2>
+          <p class="footer__address">
+            <i class="ph ph-map-pin" aria-hidden="true"></i>
+            <span>Ponte Nova – MG</span>
+          </p>
+          <p class="footer__address">
+            <i class="ph ph-map-pin" aria-hidden="true"></i>
+            <span>Rua José Mendes, 123 – Guarapiranga</span>
+          </p>
+        </section>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          © 2026 SorrisoPremium. Todos os direitos reservados.
+        </p>
+        <ul class="footer__legal-list">
+          <li><a class="footer__legal-link" href="#politica-privacidade" data-legal="privacidade">Política de Privacidade</a></li>
+          <li aria-hidden="true">|</li>
+          <li><a class="footer__legal-link" href="#termos-uso" data-legal="termos">Termos de Uso</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/5531984519234?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20SorrisoPremium%20e%20gostaria%20de%20agendar%20uma%20consulta." data-whatsapp="geral" aria-label="Falar no WhatsApp" target="_blank" rel="noopener noreferrer">
+    <i class="ph ph-whatsapp-logo" aria-hidden="true"></i>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+
 </html>
