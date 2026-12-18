@@ -210,6 +210,73 @@
         </div>
       </div>
     </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="faq__container">
+        <header class="faq__header">
+          <h2 class="faq__title" id="faq-title">Dúvidas frequentes</h2>
+          <p class="faq__subtitle">Informações para ajudar você a se preparar para sua consulta.</p>
+        </header>
+
+        <div class="faq__list">
+          <article class="faq__item">
+            <h3 class="faq__question">
+              <button class="faq__trigger" id="faq-trigger-treatments" type="button" aria-expanded="false" aria-controls="faq-answer-treatments">
+                <span>Quais tratamentos são oferecidos?</span>
+                <i class="ph ph-caret-down faq__icon" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-answer-treatments" aria-labelledby="faq-trigger-treatments" aria-hidden="true">
+              <div class="faq__answer-inner">
+                <p>A clínica oferece odontologia estética, implantes dentários, ortodontia e harmonização facial. A indicação é definida após avaliação profissional.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq__item">
+            <h3 class="faq__question">
+              <button class="faq__trigger" id="faq-trigger-location" type="button" aria-expanded="false" aria-controls="faq-answer-location">
+                <span>Onde fica a clínica?</span>
+                <i class="ph ph-caret-down faq__icon" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-answer-location" aria-labelledby="faq-trigger-location" aria-hidden="true">
+              <div class="faq__answer-inner">
+                <p>Estamos na Rua José Mendes, 123, no bairro Guarapiranga, em Ponte Nova – MG.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq__item">
+            <h3 class="faq__question">
+              <button class="faq__trigger" id="faq-trigger-hours" type="button" aria-expanded="false" aria-controls="faq-answer-hours">
+                <span>Qual é o horário de atendimento?</span>
+                <i class="ph ph-caret-down faq__icon" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-answer-hours" aria-labelledby="faq-trigger-hours" aria-hidden="true">
+              <div class="faq__answer-inner">
+                <p>Atendemos de segunda a sexta, das 08h às 20h, e aos sábados, das 08h às 12h.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq__item">
+            <h3 class="faq__question">
+              <button class="faq__trigger" id="faq-trigger-schedule" type="button" aria-expanded="false" aria-controls="faq-answer-schedule">
+                <span>Como posso agendar uma consulta?</span>
+                <i class="ph ph-caret-down faq__icon" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div class="faq__answer" id="faq-answer-schedule" aria-labelledby="faq-trigger-schedule" aria-hidden="true">
+              <div class="faq__answer-inner">
+                <p>Use um dos botões de agendamento do site para falar com a equipe pelo WhatsApp e consultar a disponibilidade.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
@@ -262,13 +329,8 @@
 
       <div class="footer__bottom">
         <p class="footer__copyright">
-          © 2026 SorrisoPremium. Todos os direitos reservados.
+          © <span id="current-year">2026</span> SorrisoPremium. Todos os direitos reservados.
         </p>
-        <ul class="footer__legal-list">
-          <li><span>Política de Privacidade</span></li>
-          <li aria-hidden="true">|</li>
-          <li><span>Termos de Uso</span></li>
-        </ul>
       </div>
     </div>
   </footer>
@@ -277,7 +339,7 @@
     <i class="ph ph-whatsapp-logo" aria-hidden="true"></i>
   </a>
 
-  <script src="./js/script.js" defer></script>
+  <script type="module" src="./js/script.js"></script>
 
 </body>
 
