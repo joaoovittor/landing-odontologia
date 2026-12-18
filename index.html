@@ -13,7 +13,6 @@
   <link rel="stylesheet" href="./css/tipografia.css">
   <link rel="stylesheet" href="./css/geral.css">
   <link rel="stylesheet" href="./css/style.css">
-  <script src="https://unpkg.com/@phosphor-icons/web"></script>
 </head>
 
 <body>
@@ -36,12 +35,12 @@
     </nav>
 
     <a class="button button--primary header__cta" href="https://wa.me/5531984519234?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20SorrisoPremium%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener noreferrer">
-      <i class="ph ph-whatsapp-logo" aria-hidden="true"></i>
+      <img src="img/icons/whatsapp.svg" alt="" aria-hidden="true">
       <span>Agendar Consulta</span>
     </a>
 
     <button class="header__menu-toggle" type="button" aria-label="Abrir menu" aria-controls="navegacao-principal" aria-expanded="false">
-      <i class="ph ph-list" aria-hidden="true"></i>
+      <img class="header__menu-icon" src="img/icons/menu_hamburguer.svg" alt="" aria-hidden="true">
     </button>
   </header>
 
@@ -56,12 +55,24 @@
           Odontologia e estética de alto padrão em Ponte Nova e Guarapiranga.
         </p>
         <a class="button button--primary hero__cta" href="https://wa.me/5531984519234?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20SorrisoPremium%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener noreferrer">
-          <i class="ph ph-whatsapp-logo" aria-hidden="true"></i>
+          <img src="img/icons/whatsapp.svg" alt="" aria-hidden="true">
           <span>Agendar Consulta pelo WhatsApp <span aria-hidden="true">→</span></span>
         </a>
       </div>
       <div class="hero__media">
-        <img class="hero__image" src="./img/sorriso-premium.png" alt="Paciente sorrindo em uma clínica odontológica moderna">
+        <picture class="hero__picture">
+          <source
+            type="image/webp"
+            srcset="./img/optimized/sorriso-premium-640.webp 640w, ./img/optimized/sorriso-premium-960.webp 960w"
+            sizes="(max-width: 48rem) calc(100vw - 2rem), 34rem">
+          <img
+            class="hero__image"
+            src="./img/sorriso-premium.png"
+            alt="Paciente sorrindo em uma clínica odontológica moderna"
+            width="1183"
+            height="1330"
+            fetchpriority="high">
+        </picture>
       </div>
     </section>
 
@@ -70,22 +81,22 @@
         <h2 class="tratamentos__title" id="tratamentos-title">Nossos Tratamentos</h2>
         <div class="tratamentos__grid">
           <article class="tratamentos__card">
-            <img class="tratamentos__icon" src="img/icons/tratamento_odontologia_estetica.svg" alt="">
+            <img class="tratamentos__icon" src="img/icons/tratamento_odontologia_estetica.svg" alt="" width="44" height="44">
             <h3 class="tratamentos__card-title">Odontologia Estética</h3>
             <p class="tratamentos__card-desc">Lentes de contato dental e clareamento para um sorriso natural.</p>
           </article>
           <article class="tratamentos__card">
-            <img class="tratamentos__icon" src="img/icons/implant.png" alt="">
+            <img class="tratamentos__icon" src="img/icons/implant.png" alt="" width="44" height="44">
             <h3 class="tratamentos__card-title">Implantes Dentários</h3>
             <p class="tratamentos__card-desc">Recupere sua mastigação e segurança com implantes modernos.</p>
           </article>
           <article class="tratamentos__card">
-            <img class="tratamentos__icon" src="img/icons/ortodontia.png" alt="">
+            <img class="tratamentos__icon" src="img/icons/ortodontia.png" alt="" width="44" height="44">
             <h3 class="tratamentos__card-title">Ortodontia</h3>
             <p class="tratamentos__card-desc">Alinhadores invisíveis e aparelhos para um sorriso alinhado.</p>
           </article>
           <article class="tratamentos__card">
-            <img class="tratamentos__icon" src="img/icons/harmonizacao.png" alt="">
+            <img class="tratamentos__icon" src="img/icons/harmonizacao.png" alt="" width="44" height="44">
             <h3 class="tratamentos__card-title">Harmonização Facial</h3>
             <p class="tratamentos__card-desc">Procedimentos sutis para realçar seus traços com naturalidade.</p>
           </article>
@@ -102,28 +113,41 @@
           </p>
         </header>
         <div class="clinica__content">
-          <img class="clinica__image" src="img/fa02.webp" alt="Fachada moderna da clínica SorrisoPremium" loading="lazy">
+          <picture class="clinica__image-picture">
+            <source
+              type="image/webp"
+              srcset="img/optimized/clinica-640.webp 640w, img/optimized/clinica-800.webp 800w"
+              sizes="(max-width: 48rem) calc(100vw - 2rem), 50vw">
+            <img
+              class="clinica__image"
+              src="img/fa02.webp"
+              alt="Fachada moderna da clínica SorrisoPremium"
+              width="800"
+              height="500"
+              loading="lazy"
+              decoding="async">
+          </picture>
           <div class="clinica__details">
             <h3 class="clinica__unit-title">
-              <i class="ph ph-map-pin" aria-hidden="true"></i>
+              <img class="clinica__unit-icon" src="img/icons/localizacao.svg" alt="" aria-hidden="true">
               <span>Ponte Nova – MG</span>
             </h3>
             <div class="clinica__detail">
-              <i class="ph ph-map-pin" aria-hidden="true"></i>
+              <img src="img/icons/localizacao.svg" alt="" aria-hidden="true">
               <p class="clinica__detail-copy">
                 <span>Rua José Mendes, 123 – Guarapiranga</span>
                 <span>Ponte Nova – MG</span>
               </p>
             </div>
             <div class="clinica__detail">
-              <i class="ph ph-clock" aria-hidden="true"></i>
+              <img src="img/icons/horario.svg" alt="" aria-hidden="true">
               <p class="clinica__detail-copy">
                 <span>Segunda a Sexta: 08h às 20h</span>
                 <span>Sábado: 08h às 12h</span>
               </p>
             </div>
             <a class="button button--secondary clinica__map-link" href="https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Mendes%2C+123%2C+Guarapiranga%2C+Ponte+Nova%2C+MG" target="_blank" rel="noopener noreferrer">
-              <i class="ph ph-map-pin" aria-hidden="true"></i>
+              <img src="img/icons/localizacao.svg" alt="" aria-hidden="true">
               <span>Ver no Google Maps <span aria-hidden="true">→</span></span>
             </a>
           </div>
@@ -147,7 +171,20 @@
           </a>
         </div>
         <div class="sobre__media">
-          <img class="sobre__image" src="img/sorrisopremium-sobre-nos-800x450.webp" alt="Recepção acolhedora da clínica SorrisoPremium" loading="lazy">
+          <picture>
+            <source
+              type="image/webp"
+              srcset="img/optimized/sobre-nos-608.webp 608w, img/optimized/sobre-nos-800.webp 800w"
+              sizes="(max-width: 48rem) calc(100vw - 2rem), 40rem">
+            <img
+              class="sobre__image"
+              src="img/sorrisopremium-sobre-nos-800x450.webp"
+              alt="Recepção acolhedora da clínica SorrisoPremium"
+              width="800"
+              height="450"
+              loading="lazy"
+              decoding="async">
+          </picture>
         </div>
       </div>
     </section>
@@ -161,49 +198,67 @@
         <div class="avaliacoes__grid">
           <article class="avaliacoes__card">
             <div class="avaliacoes__stars" aria-label="5 de 5 estrelas">
-              <i class="ph-fill ph-star" aria-hidden="true"></i>
-              <i class="ph-fill ph-star" aria-hidden="true"></i>
-              <i class="ph-fill ph-star" aria-hidden="true"></i>
-              <i class="ph-fill ph-star" aria-hidden="true"></i>
-              <i class="ph-fill ph-star" aria-hidden="true"></i>
+              <img src="img/icons/estrela_avaliacao.svg" alt="" aria-hidden="true">
+              <img src="img/icons/estrela_avaliacao.svg" alt="" aria-hidden="true">
+              <img src="img/icons/estrela_avaliacao.svg" alt="" aria-hidden="true">
+              <img src="img/icons/estrela_avaliacao.svg" alt="" aria-hidden="true">
+              <img src="img/icons/estrela_avaliacao.svg" alt="" aria-hidden="true">
             </div>
             <blockquote class="avaliacoes__quote">
               <p>“Atendimento impecável e resultado incrível! Recomendo demais!”</p>
             </blockquote>
             <div class="avaliacoes__author">
-              <img class="avaliacoes__avatar" src="img/avatar/juliana_alves.png" alt="" loading="lazy">
+              <picture class="avaliacoes__avatar-picture">
+                <source
+                  type="image/webp"
+                  srcset="img/optimized/juliana_alves-88.webp 88w, img/optimized/juliana_alves-176.webp 176w"
+                  sizes="44px">
+                <img class="avaliacoes__avatar" src="img/avatar/juliana_alves.png" alt="" width="614" height="614" loading="lazy" decoding="async">
+              </picture>
               <p class="avaliacoes__author-name">Juliana Mendes – Guarapiranga</p>
             </div>
           </article>
           <article class="avaliacoes__card">
             <div class="avaliacoes__stars" aria-label="5 de 5 estrelas">
-              <i class="ph-fill ph-star" aria-hidden="true"></i>
-              <i class="ph-fill ph-star" aria-hidden="true"></i>
-              <i class="ph-fill ph-star" aria-hidden="true"></i>
-              <i class="ph-fill ph-star" aria-hidden="true"></i>
-              <i class="ph-fill ph-star" aria-hidden="true"></i>
+              <img src="img/icons/estrela_avaliacao.svg" alt="" aria-hidden="true">
+              <img src="img/icons/estrela_avaliacao.svg" alt="" aria-hidden="true">
+              <img src="img/icons/estrela_avaliacao.svg" alt="" aria-hidden="true">
+              <img src="img/icons/estrela_avaliacao.svg" alt="" aria-hidden="true">
+              <img src="img/icons/estrela_avaliacao.svg" alt="" aria-hidden="true">
             </div>
             <blockquote class="avaliacoes__quote">
               <p>“Profissionais atenciosos e uma clínica com estrutura incrível!”</p>
             </blockquote>
             <div class="avaliacoes__author">
-              <img class="avaliacoes__avatar" src="img/avatar/rafael_souza.png" alt="" loading="lazy">
+              <picture class="avaliacoes__avatar-picture">
+                <source
+                  type="image/webp"
+                  srcset="img/optimized/rafael_souza-88.webp 88w, img/optimized/rafael_souza-176.webp 176w"
+                  sizes="44px">
+                <img class="avaliacoes__avatar" src="img/avatar/rafael_souza.png" alt="" width="614" height="614" loading="lazy" decoding="async">
+              </picture>
               <p class="avaliacoes__author-name">Rafael Souza – Ponte Nova</p>
             </div>
           </article>
           <article class="avaliacoes__card">
             <div class="avaliacoes__stars" aria-label="5 de 5 estrelas">
-              <i class="ph-fill ph-star" aria-hidden="true"></i>
-              <i class="ph-fill ph-star" aria-hidden="true"></i>
-              <i class="ph-fill ph-star" aria-hidden="true"></i>
-              <i class="ph-fill ph-star" aria-hidden="true"></i>
-              <i class="ph-fill ph-star" aria-hidden="true"></i>
+              <img src="img/icons/estrela_avaliacao.svg" alt="" aria-hidden="true">
+              <img src="img/icons/estrela_avaliacao.svg" alt="" aria-hidden="true">
+              <img src="img/icons/estrela_avaliacao.svg" alt="" aria-hidden="true">
+              <img src="img/icons/estrela_avaliacao.svg" alt="" aria-hidden="true">
+              <img src="img/icons/estrela_avaliacao.svg" alt="" aria-hidden="true">
             </div>
             <blockquote class="avaliacoes__quote">
               <p>“Me senti muito bem cuidada em todas as etapas. Excelente atendimento!”</p>
             </blockquote>
             <div class="avaliacoes__author">
-              <img class="avaliacoes__avatar" src="img/avatar/carla_mendes.png" alt="" loading="lazy">
+              <picture class="avaliacoes__avatar-picture">
+                <source
+                  type="image/webp"
+                  srcset="img/optimized/carla_mendes-88.webp 88w, img/optimized/carla_mendes-176.webp 176w"
+                  sizes="44px">
+                <img class="avaliacoes__avatar" src="img/avatar/carla_mendes.png" alt="" width="614" height="614" loading="lazy" decoding="async">
+              </picture>
               <p class="avaliacoes__author-name">Ana Paula Ribeiro – Guarapiranga</p>
             </div>
           </article>
@@ -223,7 +278,7 @@
             <h3 class="faq__question">
               <button class="faq__trigger" id="faq-trigger-treatments" type="button" aria-expanded="false" aria-controls="faq-answer-treatments">
                 <span>Quais tratamentos são oferecidos?</span>
-                <i class="ph ph-caret-down faq__icon" aria-hidden="true"></i>
+                <span class="faq__icon" aria-hidden="true"></span>
               </button>
             </h3>
             <div class="faq__answer" id="faq-answer-treatments" aria-labelledby="faq-trigger-treatments" aria-hidden="true">
@@ -237,7 +292,7 @@
             <h3 class="faq__question">
               <button class="faq__trigger" id="faq-trigger-location" type="button" aria-expanded="false" aria-controls="faq-answer-location">
                 <span>Onde fica a clínica?</span>
-                <i class="ph ph-caret-down faq__icon" aria-hidden="true"></i>
+                <span class="faq__icon" aria-hidden="true"></span>
               </button>
             </h3>
             <div class="faq__answer" id="faq-answer-location" aria-labelledby="faq-trigger-location" aria-hidden="true">
@@ -251,7 +306,7 @@
             <h3 class="faq__question">
               <button class="faq__trigger" id="faq-trigger-hours" type="button" aria-expanded="false" aria-controls="faq-answer-hours">
                 <span>Qual é o horário de atendimento?</span>
-                <i class="ph ph-caret-down faq__icon" aria-hidden="true"></i>
+                <span class="faq__icon" aria-hidden="true"></span>
               </button>
             </h3>
             <div class="faq__answer" id="faq-answer-hours" aria-labelledby="faq-trigger-hours" aria-hidden="true">
@@ -265,7 +320,7 @@
             <h3 class="faq__question">
               <button class="faq__trigger" id="faq-trigger-schedule" type="button" aria-expanded="false" aria-controls="faq-answer-schedule">
                 <span>Como posso agendar uma consulta?</span>
-                <i class="ph ph-caret-down faq__icon" aria-hidden="true"></i>
+                <span class="faq__icon" aria-hidden="true"></span>
               </button>
             </h3>
             <div class="faq__answer" id="faq-answer-schedule" aria-labelledby="faq-trigger-schedule" aria-hidden="true">
@@ -310,18 +365,18 @@
         <div class="footer__map">
           <a class="footer__map-link" href="https://www.google.com/maps/search/?api=1&query=Rua+Jos%C3%A9+Mendes%2C+123%2C+Guarapiranga%2C+Ponte+Nova%2C+MG" target="_blank" rel="noopener noreferrer" aria-label="Abrir localização no Google Maps">
             <img class="footer__map-image" src="img/mapa.webp" alt="Mapa ilustrativo da região de Ponte Nova" loading="lazy">
-            <span class="footer__map-badge"><i class="ph ph-map-pin" aria-hidden="true"></i> Ver no Google Maps</span>
+            <span class="footer__map-badge"><img src="img/icons/localizacao.svg" alt="" aria-hidden="true"> Ver no Google Maps</span>
           </a>
         </div>
 
         <section aria-labelledby="footer-clinic-title">
           <h2 class="footer__heading" id="footer-clinic-title">Nossa Clínica</h2>
           <p class="footer__address">
-            <i class="ph ph-map-pin" aria-hidden="true"></i>
+            <img src="img/icons/localizacao.svg" alt="" aria-hidden="true">
             <span>Ponte Nova – MG</span>
           </p>
           <p class="footer__address">
-            <i class="ph ph-map-pin" aria-hidden="true"></i>
+            <img src="img/icons/localizacao.svg" alt="" aria-hidden="true">
             <span>Rua José Mendes, 123 – Guarapiranga</span>
           </p>
         </section>
@@ -336,7 +391,7 @@
   </footer>
 
   <a class="whatsapp-float" href="https://wa.me/5531984519234?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20SorrisoPremium%20e%20gostaria%20de%20agendar%20uma%20consulta." aria-label="Falar no WhatsApp" target="_blank" rel="noopener noreferrer">
-    <i class="ph ph-whatsapp-logo" aria-hidden="true"></i>
+    <img src="img/icons/whatsapp.svg" alt="" aria-hidden="true">
   </a>
 
   <script type="module" src="./js/script.js"></script>

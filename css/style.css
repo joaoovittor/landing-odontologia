@@ -45,9 +45,11 @@
     transform var(--transition-standard);
 }
 
-.button i {
+.button img {
   flex: 0 0 auto;
-  font-size: 1.25rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  object-fit: contain;
 }
 
 .button--primary {
@@ -182,8 +184,9 @@
   white-space: nowrap;
 }
 
-.header__cta i {
-  font-size: 1.125rem;
+.header__cta img {
+  width: 1.125rem;
+  height: 1.125rem;
 }
 
 .header__menu-toggle {
@@ -208,8 +211,9 @@
   background: var(--bg-soft);
 }
 
-.header__menu-toggle i {
-  font-size: 1.5rem;
+.header__menu-icon {
+  width: 1.5rem;
+  height: 1.5rem;
 }
 
 /* Apresentação principal */
@@ -288,8 +292,14 @@
   pointer-events: none;
 }
 
+.hero__picture {
+  display: block;
+}
+
 .hero__image {
+  display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 0.92;
   border-radius: var(--radius-large);
   object-fit: cover;
@@ -419,12 +429,18 @@
 }
 
 .clinica__image {
+  display: block;
   width: 100%;
+  height: auto;
   min-height: 15rem;
   max-height: 27rem;
   border-radius: var(--radius-large);
   object-fit: cover;
   object-position: center;
+}
+
+.clinica__image-picture {
+  display: block;
 }
 
 .clinica__details {
@@ -451,8 +467,10 @@
   font-weight: 700;
 }
 
-.clinica__unit-title i {
+.clinica__unit-icon {
   flex: 0 0 auto;
+  width: 1.25rem;
+  height: 1.25rem;
 }
 
 .clinica__detail {
@@ -461,16 +479,16 @@
   gap: var(--space-3);
 }
 
-.clinica__detail > i {
-  display: grid;
+.clinica__detail > img {
+  display: block;
   width: 2.75rem;
   height: 2.75rem;
   flex: 0 0 auto;
-  place-items: center;
+  box-sizing: border-box;
+  padding: var(--space-3);
   border-radius: 50%;
   background: var(--bg-mint-soft);
-  color: var(--color-primary);
-  font-size: 1.375rem;
+  object-fit: contain;
 }
 
 .clinica__detail-copy {
@@ -539,6 +557,10 @@
   margin-inline: auto;
 }
 
+.sobre__media > picture {
+  display: block;
+}
+
 .sobre__media::before {
   position: absolute;
   z-index: -1;
@@ -549,7 +571,9 @@
 }
 
 .sobre__image {
+  display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 1.35;
   border-radius: var(--radius-large);
   object-fit: cover;
@@ -593,6 +617,11 @@
   line-height: 1;
 }
 
+.avaliacoes__stars img {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
 .avaliacoes__quote {
   margin: var(--space-4) var(--space-0) var(--space-6);
   color: var(--color-text);
@@ -612,11 +641,19 @@
 }
 
 .avaliacoes__avatar {
+  display: block;
   width: 2.75rem;
   height: 2.75rem;
   flex: 0 0 auto;
   border-radius: 50%;
   object-fit: cover;
+}
+
+.avaliacoes__avatar-picture {
+  display: block;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex: 0 0 auto;
 }
 
 .avaliacoes__author-name {
@@ -687,14 +724,17 @@
 }
 
 .faq__icon {
+  width: 0.6rem;
+  height: 0.6rem;
   flex: 0 0 auto;
-  color: var(--color-primary);
-  font-size: 1.25rem;
+  border-right: 2px solid var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+  transform: rotate(45deg);
   transition: transform var(--transition-standard);
 }
 
 .faq__item.is-open .faq__icon {
-  transform: rotate(180deg);
+  transform: rotate(225deg);
 }
 
 .faq__answer {
@@ -845,8 +885,10 @@
   white-space: nowrap;
 }
 
-.footer__map-badge i {
-  font-size: 1rem;
+.footer__map-badge img {
+  width: 1rem;
+  height: 1rem;
+  filter: brightness(0) invert(1);
 }
 
 .footer__map-link:hover .footer__map-image,
@@ -877,11 +919,12 @@
   font-size: 0.875rem;
 }
 
-.footer__address i {
+.footer__address img {
+  width: 1.125rem;
+  height: 1.125rem;
   flex: 0 0 auto;
   margin-top: 0.2em;
-  color: var(--bg-white);
-  font-size: 1.125rem;
+  filter: brightness(0) invert(1);
 }
 
 .footer__bottom {
@@ -925,8 +968,9 @@
   background: var(--color-whatsapp-hover);
 }
 
-.whatsapp-float i {
-  font-size: 1.75rem;
+.whatsapp-float img {
+  width: 1.75rem;
+  height: 1.75rem;
 }
 
 /* Ajustes para telas pequenas */
