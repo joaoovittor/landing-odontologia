@@ -1,0 +1,15 @@
+:root {
+  --font-main: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+  font-family: var(--font-main);
+  font-size: 1rem;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button {
+  font: inherit;
+}

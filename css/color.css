@@ -1,0 +1,34 @@
+:root {
+  color-scheme: light;
+  --bg-white: #ffffff;
+  --bg-soft: #f8fafc;
+  --bg-mint-soft: #e6f4f1;
+  --color-primary: #0f766e;
+  --color-primary-dark: #115e59;
+  --color-navy: #0f172a;
+  --color-navy-hover: #1e293b;
+  --color-whatsapp: #25d366;
+  --color-whatsapp-hover: #1ebe5d;
+  --color-text: #1e293b;
+  --color-text-muted: #64748b;
+  --color-star: #f59e0b;
+  --border-light: #e2e8f0;
+  --color-white-transparent: rgba(255, 255, 255, 0.1);
+  --color-white-clear: rgba(255, 255, 255, 0);
+  --color-transparent: transparent;
+  --color-white-muted: rgba(255, 255, 255, 0.72);
+  --color-white-subtle: rgba(255, 255, 255, 0.68);
+  --color-white-soft: rgba(255, 255, 255, 0.76);
+  --border-card: rgba(226, 232, 240, 0.75);
+  --hero-fade: linear-gradient(to top, var(--bg-white) 0%, var(--color-white-clear) 22%);
+}
+
+body {
+  background: var(--bg-white);
+  color: var(--color-text);
+}
+
+::selection {
+  background: var(--bg-mint-soft);
+  color: var(--color-navy);
+}
