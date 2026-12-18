@@ -27,6 +27,7 @@ Este modelo faz parte do meu portfólio de desenvolvimento Front-End freelancer.
 
 - **HTML5:** Estruturação semântica e otimizada para SEO local.
 - **CSS3:** Estilização pura utilizando variáveis (`:root`), Flexbox, CSS Grid e abordagem **Mobile First**.
+- **CleanCSS:** Consolida e minifica os arquivos CSS em uma única folha para produção.
 - **JavaScript (Vanilla):** Módulos para menu mobile, FAQ, animações e helpers de interface.
 
 ## 🎨 Identidade Visual
@@ -53,7 +54,20 @@ Este modelo faz parte do meu portfólio de desenvolvimento Front-End freelancer.
    cd landing-odontologia
    ```
 3. Inicie um servidor local na pasta do projeto (por exemplo, com a extensão **Live Server** no VS Code ou `python -m http.server 8000`).
-4. Acesse `http://localhost:8000` no navegador. Como o projeto usa módulos JavaScript, não abra o `index.html` diretamente via `file://`.
+4. Abra a URL informada pelo servidor. Com o comando Python acima, acesse `http://localhost:8000`. Como o projeto usa módulos JavaScript, não abra o `index.html` diretamente via `file://`.
+
+## 🧰 Build do CSS
+
+Os estilos-fonte ficam separados e são reunidos por `css/main.css`. Para regenerar a folha minificada depois de editar os estilos:
+
+É necessário ter Node.js e npm instalados.
+
+```bash
+npm install
+npm run build:css
+```
+
+O HTML carrega `css/site.min.css`, gerado pelo comando acima.
 
 ---
 

@@ -839,6 +839,10 @@
   object-fit: contain;
 }
 
+.footer__social-link .footer__whatsapp-icon {
+  filter: none;
+}
+
 .footer__map {
   overflow: hidden;
   min-height: 10rem;

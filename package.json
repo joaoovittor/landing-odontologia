@@ -1,0 +1,10 @@
+{
+  "name": "landing-odontologia",
+  "private": true,
+  "scripts": {
+    "build:css": "node scripts/build-css.js"
+  },
+  "devDependencies": {
+    "clean-css": "5.3.3"
+  }
+}
