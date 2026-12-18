@@ -199,7 +199,6 @@
   border: 1px solid var(--border-light);
   border-radius: var(--radius-small);
   background: var(--bg-white);
-  color: var(--color-navy);
   cursor: pointer;
   transition:
     background-color var(--transition-standard),
@@ -364,6 +363,10 @@
   width: 2.75rem;
   height: 2.75rem;
   object-fit: contain;
+}
+
+.tratamentos__icon--implant {
+  transform: translateX(0.4rem);
 }
 
 .tratamentos__card-title {
@@ -612,9 +615,6 @@
 .avaliacoes__stars {
   display: flex;
   gap: var(--space-1);
-  color: var(--color-star);
-  font-size: 1.1rem;
-  line-height: 1;
 }
 
 .avaliacoes__stars img {
@@ -956,7 +956,6 @@
   border-radius: 50%;
   background: var(--color-whatsapp);
   box-shadow: var(--shadow-float);
-  color: var(--bg-white);
   text-decoration: none;
   transition:
     background-color var(--transition-standard),
