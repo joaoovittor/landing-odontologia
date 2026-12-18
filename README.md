@@ -32,6 +32,12 @@ Este modelo faz parte do meu portfólio de desenvolvimento Front-End freelancer.
 - **Azul-Marinho Escuro:** `#0F172A` (Contraste e sofisticação)
 - **Verde WhatsApp:** `#25D366` (Ação e conversão rápida)
 
+## Créditos dos Ícones
+
+- **Harmonização Facial:** ícone por [Park Mi Kyoung](https://www.flaticon.com/authors/park-mi-kyoung), via [Flaticon](https://www.flaticon.com/).
+- **Ortodontia:** ícone por [Maan Icons](https://www.flaticon.com/authors/maan-icons), via [Flaticon](https://www.flaticon.com/).
+- **Implantes Dentários:** ícone por [Magnific](https://www.flaticon.com/authors/magnific), via [Flaticon](https://www.flaticon.com/).
+
 ## 🚀 Como rodar o projeto localmente
 
 1. Clone este repositório:
