@@ -23,7 +23,7 @@ Este modelo faz parte do meu portfólio de desenvolvimento Front-End freelancer.
 
 - **HTML5:** Estruturação semântica e otimizada para SEO local.
 - **CSS3:** Estilização pura utilizando variáveis (`:root`), Flexbox, CSS Grid e abordagem **Mobile First**.
-- **JavaScript (Vanilla):** Interatividade leve, menu mobile e redirecionamento dinâmico para o WhatsApp com mensagens personalizadas por unidade.
+- **JavaScript (Vanilla):** Interatividade leve e menu mobile acessível.
 
 ## 🎨 Identidade Visual
 
